@@ -1,5 +1,10 @@
 # Change history
 
+## Research Philosophy & Methodology V1.1 — 2026-12-26 — approved
+- Integrated independent thinking, open collaboration, shared learning and all five alignment findings (R01, R02, O01–O03).
+- Preserved Methodology V1.0 and Research Framework V1.1; no hypothesis status changed.
+- See [alignment record](Reviews/Methodology-V1.1-Alignment-2026-12-26.md).
+
 ## V1.1 — 2026-12-26 — proposed
 - Added national, enterprise and individual strategic readiness; enterprise business strategy and human–AI collaboration.
 - Clarified causal uncertainty, labor transition, ownership, distribution and demand feedback.
