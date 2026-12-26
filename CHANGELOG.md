@@ -1,5 +1,9 @@
 # Change history
 
+## Visual guide V0.1 — 2026-12-26
+
+Added four bilingual diagrams to make feedback, adoption and distribution easier to examine. Based on the proposed V1.1 framework and the research discussion. Documentation only. Framework, methodology, hypothesis status and historical versions remain unchanged.
+
 ## Research Philosophy & Methodology V1.1 — 2026-12-26 — approved
 - Integrated independent thinking, open collaboration, shared learning and all five alignment findings (R01, R02, O01–O03).
 - Preserved Methodology V1.0 and Research Framework V1.1; no hypothesis status changed.

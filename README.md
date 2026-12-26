@@ -16,6 +16,15 @@ Explore how AI changes productive capacity, industrial structures, economic syst
 - Society: employment, ownership, income and wealth distribution, demand, social cohesion and environmental sustainability.
 
 ## Research framework
+[**Explore four bilingual diagrams · 中英双语图册**](Visuals/README.md)
+
+![National priorities and AI investment reach households through enterprise productivity and distribution. Demand feeds back into investment.](Visuals/01-strategy.svg)
+
+These links are hypotheses. The diagrams explore national capabilities, enterprise value and how productivity gains might reach households.
+
+<details>
+<summary>Original framework flowchart</summary>
+
 ```mermaid
 flowchart TD
  A[AI revolution and global context] --> B[National strategy]
@@ -32,6 +41,8 @@ flowchart TD
  J -.-> D
  J -.-> G
 ```
+
+</details>
 
 ## Start here
 - [Current Research Philosophy & Methodology V1.1](Framework/Research-Philosophy-and-Methodology-V1.1.md) — approved research and collaboration principles.
