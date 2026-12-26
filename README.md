@@ -34,6 +34,7 @@ flowchart TD
 ```
 
 ## Start here
+- [Research Philosophy & Methodology V1.0](Framework/Research-Philosophy-and-Methodology-V1.0.md) — strategic judgment, dynamic evidence and independent challenge.
 - [Current framework V1.1 (English)](Framework/Framework-V1.1.md)
 - [Current framework V1.1 (中文)](Framework/Framework-V1.1.zh-CN.md)
 - [Historical V1.0](Framework/Framework-V1.0.md) — preserved unchanged; its earlier private-repository proposal is superseded.
