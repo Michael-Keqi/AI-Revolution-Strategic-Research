@@ -16,9 +16,11 @@ Explore how AI changes productive capacity, industrial structures, economic syst
 - Society: employment, ownership, income and wealth distribution, demand, social cohesion and environmental sustainability.
 
 ## Research framework
-[**Explore four bilingual diagrams · 中英双语图册**](Visuals/README.md)
+[**Visual Guide V0.2 · 六张中英双语研究图**](Visuals/README.md)
 
 ![National priorities and AI investment reach households through enterprise productivity and distribution. Demand feeds back into investment.](Visuals/01-strategy.svg)
+
+[05 · From AI Capability to Human Value](Visuals/05-human-value.svg) · [06 · Beyond Labor Income](Visuals/06-time-dividend.svg)
 
 These links are hypotheses. The diagrams explore national capabilities, enterprise value and how productivity gains might reach households.
 

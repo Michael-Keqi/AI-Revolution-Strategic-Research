@@ -1,8 +1,12 @@
 # AI Revolution · 研究图册
 
-Visual guide V0.1 · 2026-12-26 · Conceptual and open to challenge
+Visual Guide V0.2 · 2026-12-26 · Conceptual and open to challenge
 
 [English framework](../Framework/Framework-V1.1.md) · [中文框架](../Framework/Framework-V1.1.zh-CN.md) · [Hypotheses H01–H10](../Hypotheses/REGISTER.md) · [Methodology](../Framework/Research-Philosophy-and-Methodology-V1.1.md)
+
+Figures 01–04 retain their original V0.1 numbering. Figures 05–06 explore how people might benefit from AI. [View V0.1](https://github.com/Michael-Keqi/AI-Revolution-Strategic-Research/tree/e477bd2f9967ce5db69a84e7621df85e6a96f997/Visuals)
+
+原四图保留 V0.1 的 /04 编号。新增两图探讨价值转化与分享，沿用现有研究假设。
 
 These original diagrams explore the proposed V1.1 framework. Arrows suggest relationships to test. Shared prosperity is a goal. No causal effects have been estimated.
 
@@ -47,3 +51,25 @@ Follow a task through operations, customer outcomes and cash flow. Check whether
 区分财富存量与收入流量。即使收益集中，降价也可能改善实际购买力。若订单增长来自出口，应单独检验国内家庭消费。
 
 Access, earnings and transfers can each affect purchasing power. Compare real median income and consumption across groups, accounting for price changes.
+
+## 05 From AI Capability to Human Value · 从 AI 能力到人类价值
+
+§§1, 5–7, 9 · H01, H05, H06, H09
+
+![AI capability may yield economic value and improve lives. High costs and concentrated gains can interrupt the two transitions.](05-human-value.svg)
+
+**Can AI create real value for humanity?** Compare net gains against the best feasible alternative, including integration, supervision and downtime. Then examine who benefited. A rise in profit alone leaves the second question open.
+
+**AI 能否真正为人类创造价值？** 第一步，把集成、监督和停机成本计入，与可行的替代方案比较。第二步，分群体观察实际收入、技能、机会与自由时间的变化。企业利润增加只能回答其中一部分。
+
+## 06 Beyond Labor Income · 超越劳动收入
+
+### Sharing the AI Productivity Dividend · 如何分享 AI 生产率红利？
+
+§§6–7, 9–10 · H06, H07, H09 · Exploratory question / 探索性问题
+
+![Six channels include wages, capital returns, lower prices, public services, skills and discretionary time. Who controls the hours saved?](06-time-dividend.svg)
+
+**Can humanity share that value wisely?** The six channels can overlap. Compare actual hours, take-home pay, workload and control over schedules before and after adoption. Required training may improve skills while leaving discretionary time unchanged.
+
+**人类能否以更合理的方式分享这些价值？** 六种渠道可能重叠。比较采用 AI 前后的实际工时、到手收入、工作强度和时间安排权。假设某项任务每天节省一小时，企业将其中四十分钟安排为必修培训，剩余二十分钟由员工自由安排。在本图的定义下，只有这二十分钟算作时间红利。此例仅作说明。

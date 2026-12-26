@@ -1,5 +1,9 @@
 # Change history
 
+## Visual Guide V0.2 — 2026-12-26
+
+Added bilingual figures 05 and 06 to distinguish two possible failures in value creation and to examine who controls time saved by AI. Both are conceptual extensions from the research discussion. Figures 01–04, Framework V1.1 and the hypothesis register remain unchanged.
+
 ## Visual guide V0.1 — 2026-12-26
 
 Added four bilingual diagrams to make feedback, adoption and distribution easier to examine. Based on the proposed V1.1 framework and the research discussion. Documentation only. Framework, methodology, hypothesis status and historical versions remain unchanged.
