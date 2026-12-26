@@ -1,0 +1,51 @@
+# AI Revolution Strategic Research
+
+**Understanding the Impact. Preparing for the Transformation. Advancing Human Prosperity.**
+
+Open research on the transformative impact of AI and strategic readiness across nations, enterprises, individuals, and society.
+
+Established: 2026-12-26 | Research lead: Michael-Keqi Liu | Status: conceptual research, open to challenge
+
+## Mission
+Explore how AI changes productive capacity, industrial structures, economic systems and human development. Advance awareness, understanding and strategic readiness through open inquiry, independent thinking, evidence and continuous learning. Explore how human wisdom and AI can jointly create greater value and contribute to shared prosperity and sustainable development.
+
+## Scope
+- Nations: strategic drivers, industrial ecosystems, capital allocation, security and social governance.
+- Enterprises: business strategy, resource and asset allocation, capabilities, operating models and value realization.
+- Individuals: AI assistance, augmentation, collaboration, learning and human agency.
+- Society: employment, ownership, income and wealth distribution, demand, social cohesion and environmental sustainability.
+
+## Research framework
+```mermaid
+flowchart TD
+ A[AI revolution and global context] --> B[National strategy]
+ B --> C[Capital and productive resources]
+ C --> D[Enterprises and industrial ecosystems]
+ D --> E[Digital and physical transformation]
+ E --> F[Productivity and value creation]
+ F --> G[Employment and distribution]
+ G --> H[Demand and social sustainability]
+ H --> I[Human prosperity]
+ H --> C
+ I --> B
+ J[Continuous governance] -.-> B
+ J -.-> D
+ J -.-> G
+```
+
+## Start here
+- [Current framework V1.1 (English)](Framework/Framework-V1.1.md)
+- [Current framework V1.1 (中文)](Framework/Framework-V1.1.zh-CN.md)
+- [Historical V1.0](Framework/Framework-V1.0.md) — preserved unchanged; its earlier private-repository proposal is superseded.
+- [Hypotheses and validation plan](Hypotheses/REGISTER.md)
+- [Evidence register](Evidence/README.md) and [review process](Reviews/README.md)
+- [Research agenda](Research/README.md)
+- [Contribution guide](CONTRIBUTING.md), [AI collaboration rules](AGENTS.md), [change history](CHANGELOG.md)
+
+## Research philosophy
+Open to ideas. Grounded in evidence. Committed to learning. Oriented towards human prosperity.
+
+This is independent exploratory research, not an official institutional position, a validated economic theory or a software implementation project. Related research may inform it, but no other project is a prerequisite. The initial framework is a synthesis of discussions, not a claim of academic novelty. AI-assisted drafting is used; human judgment and approval remain essential.
+
+## Public access and reuse
+The repository is intended to be publicly readable. No reuse license has yet been selected; public visibility alone is not a general permission to reuse or redistribute copyrighted material. Contributions and third-party material must respect applicable rights.
