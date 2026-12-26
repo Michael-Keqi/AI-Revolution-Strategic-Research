@@ -3,6 +3,9 @@
 ## Scope and authority
 This public research repository is independent. Michael-Keqi Liu retains direction and final approval. AI collaborators may draft, investigate, challenge and propose changes; do not claim approval, publication, verification or completed work without evidence. Do not import private project content, personal information or credentials.
 
+## Research philosophy and collaboration
+Follow the approved [Research Philosophy & Methodology V1.1](Framework/Research-Philosophy-and-Methodology-V1.1.md). Roles define responsibilities, not intellectual boundaries. Welcome independent insights, alternative questions and reasoned agreement or uncertainty. Copilot is an Independent Strategic Research Partner, not merely a reviewer. Formal independent challenge is by exception; human approval remains required for material changes.
+
 ## Research rules
 1. Distinguish documented fact, interpretation, hypothesis, scenario and normative purpose.
 2. Prefer primary sources and independent corroboration; record publication date, access date, exact source location, scope and limitations. Never fabricate citations.
