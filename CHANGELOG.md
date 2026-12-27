@@ -1,5 +1,9 @@
 # Change history
 
+## AI Transformation & Human Readiness — Illustrated Overview V0.3 — 2026-12-27
+
+Michael-Keqi Liu approved the bilingual artwork for public release. Added the PNG and layered SVG to give readers a visual introduction to AI capabilities, personal impacts and practical choices. Linked both from the homepage and visual index. Visual Guide V0.2, Framework V1.1 and H01–H10 remain unchanged.
+
 ## Visual Guide V0.2 — 2026-12-26
 
 Added bilingual figures 05 and 06 to distinguish two possible failures in value creation and to examine who controls time saved by AI. Both are conceptual extensions from the research discussion. Figures 01–04, Framework V1.1 and the hypothesis register remain unchanged.

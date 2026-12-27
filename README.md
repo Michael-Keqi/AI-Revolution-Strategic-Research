@@ -6,6 +6,16 @@ Open research on the transformative impact of AI and strategic readiness across 
 
 Established: 2026-12-26 | Research lead: Michael-Keqi Liu | Status: conceptual research, open to challenge
 
+## AI Transformation & Human Readiness · 公众图解概览
+
+**From Uncertainty to Shaping the Future · 从面对不确定性，到主动塑造未来**
+
+What can AI help you do that was once beyond reach? Explore how AI could change work, value creation and everyday life, and how you can shape those changes.
+
+[![Bilingual overview of AI capabilities, opportunities, risks and actions for individuals, businesses and governments](Visuals/AI-Overview-V0.3-Bilingual.png)](Visuals/AI-Overview-V0.3-Bilingual.png)
+
+V0.3 · 2026-12-27 · [PNG · 4608 × 3072](Visuals/AI-Overview-V0.3-Bilingual.png) · [SVG · editable text overlays on a raster illustration](Visuals/AI-Overview-V0.3-Bilingual.svg)
+
 ## Mission
 Explore how AI changes productive capacity, industrial structures, economic systems and human development. Advance awareness, understanding and strategic readiness through open inquiry, independent thinking, evidence and continuous learning. Explore how human wisdom and AI can jointly create greater value and contribute to shared prosperity and sustainable development.
 

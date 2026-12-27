@@ -1,5 +1,17 @@
 # AI Revolution · 研究图册
 
+## An Illustrated Overview · 公众图解概览 V0.3
+
+**AI Transformation & Human Readiness** · Final artwork · 2026-12-27
+
+[PNG · 4608 × 3072](AI-Overview-V0.3-Bilingual.png) · [SVG · editable text overlays on a raster illustration](AI-Overview-V0.3-Bilingual.svg)
+
+从认知辅助、数字任务执行和物理操作出发，思考 AI 如何影响工作、价值创造与日常生活。技术、产业与社会的变化可能不同步。M4、M5 描述可能出现的社会变化，具体走向取决于人的选择与制度安排。
+
+The overview introduces three overlapping AI capabilities and practical choices for individuals, businesses and governments. M4 and M5 are conditional scenarios. The research questions remain open.
+
+## Six thematic diagrams · 六张专题图
+
 Visual Guide V0.2 · 2026-12-26 · Conceptual and open to challenge
 
 [English framework](../Framework/Framework-V1.1.md) · [中文框架](../Framework/Framework-V1.1.zh-CN.md) · [Hypotheses H01–H10](../Hypotheses/REGISTER.md) · [Methodology](../Framework/Research-Philosophy-and-Methodology-V1.1.md)
