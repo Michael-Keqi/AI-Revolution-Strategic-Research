@@ -1,5 +1,9 @@
 # Change history
 
+## AI Industry Impact Map — Illustrated V0.5 — 2026-12-27
+
+Michael-Keqi Liu approved public release of the [English final and Chinese reference maps](Visuals/AI-Industry-Impact-Map/). The layout is fixed. Future revisions will reflect new evidence about industrial demand, constraints and customer value.
+
 ## AI Transformation & Human Readiness — Illustrated Overview V0.3 — 2026-12-27
 
 Michael-Keqi Liu approved the bilingual artwork for public release. Added the PNG and layered SVG to give readers a visual introduction to AI capabilities, personal impacts and practical choices. Linked both from the homepage and visual index. Visual Guide V0.2, Framework V1.1 and H01–H10 remain unchanged.

@@ -10,6 +10,14 @@
 
 The overview introduces three overlapping AI capabilities and practical choices for individuals, businesses and governments. M4 and M5 are conditional scenarios. The research questions remain open.
 
+## AI Industry Impact Map · 人工智能产业链影响图谱
+
+[Illustrated V0.5](AI-Industry-Impact-Map/) · [English · Final](AI-Industry-Impact-Map/AI-Industry-Map-V0.5-Illustrated-EN.png) · [中文参考版](AI-Industry-Impact-Map/AI-Industry-Map-V0.5-Illustrated-ZH.png)
+
+How does demand for AI translate into orders for chips, data centers and power equipment? The map traces these links and highlights what to verify, from grid access to repeat purchases.
+
+从客户使用 AI 到企业采购芯片、建设机房和扩充供电，哪些条件决定了需求能否兑现？欢迎用实际项目案例补充或挑战图中的判断。
+
 ## Six thematic diagrams · 六张专题图
 
 Visual Guide V0.2 · 2026-12-26 · Conceptual and open to challenge

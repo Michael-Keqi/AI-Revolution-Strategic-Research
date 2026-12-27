@@ -16,6 +16,14 @@ What can AI help you do that was once beyond reach? Explore how AI could change 
 
 V0.3 · 2026-12-27 · [PNG · 4608 × 3072](Visuals/AI-Overview-V0.3-Bilingual.png) · [SVG · editable text overlays on a raster illustration](Visuals/AI-Overview-V0.3-Bilingual.svg)
 
+## AI Industry Impact Map · 人工智能产业链影响图谱
+
+[Illustrated V0.5](Visuals/AI-Industry-Impact-Map/) · [English · Final](Visuals/AI-Industry-Impact-Map/AI-Industry-Map-V0.5-Illustrated-EN.png) · [中文参考版](Visuals/AI-Industry-Impact-Map/AI-Industry-Map-V0.5-Illustrated-ZH.png)
+
+How does demand for AI translate into orders for chips, data centers and power equipment? The map traces these links and highlights what to verify, from grid access to repeat purchases.
+
+从客户使用 AI 到企业采购芯片、建设机房和扩充供电，哪些条件决定了需求能否兑现？欢迎用实际项目案例补充或挑战图中的判断。
+
 ## Mission
 Explore how AI changes productive capacity, industrial structures, economic systems and human development. Advance awareness, understanding and strategic readiness through open inquiry, independent thinking, evidence and continuous learning. Explore how human wisdom and AI can jointly create greater value and contribute to shared prosperity and sustainable development.
 
